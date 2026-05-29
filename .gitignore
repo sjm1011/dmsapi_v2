@@ -1,0 +1,55 @@
+# Delphi-specific
+__history/
+__recovery/
+*.dcu
+*.dcp
+*.bpl
+*.dproj.local
+*.identcache
+*.stat
+*.tvsconfig
+*.projdata
+*.rsm
+*.map
+*.jdbg
+*.bpi
+*.lib
+*.obj
+*.o
+*.a
+*.~*
+
+# Executables
+*.exe
+*.dll
+*.bpl
+
+# User specific
+*.local
+*.identcache
+*.tvsconfig
+
+# Build output directories
+Win32/
+Win64/
+OSX32/
+OSX64/
+Android/
+Android64/
+iOSSimulator/
+iOSDevice32/
+iOSDevice64/
+Linux64/
+Debug/
+Release/
+
+# Backup folders
+backup/
+
+# VS Code / IDE specific
+.vscode/
+.idea/
+
+# Other temporary files
+*.bak
+*.tmp
